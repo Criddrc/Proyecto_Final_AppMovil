@@ -5,3 +5,6 @@ La aplicación móvil J&L Clean Co. fue diseñada para facilitar y modernizar la
 ## Equipo de desarrollo
 * Crid Dahiana Renteria Castillo
 * Duvier Alberto Tavera
+
+## Rama AndroidStudio
+Se creo una rama llama androidStudio en donde evidencia el codigo de app_movil
