@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "999715561412",
+    "project_id": "jlcleanco-697a3",
+    "storage_bucket": "jlcleanco-697a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999715561412:android:a14b6566219fff8433ce91",
+        "android_client_info": {
+          "package_name": "com.example.jlcleanco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBahxYZKpeTKw5Vr9_WM3mDqG1G5VV-B6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999715561412:android:131a67a36ebe8c4733ce91",
+        "android_client_info": {
+          "package_name": "com.jlcleanco.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBahxYZKpeTKw5Vr9_WM3mDqG1G5VV-B6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

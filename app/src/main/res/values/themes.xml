@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.JLCleanCo" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#0066CC</item>
+        <item name="colorPrimaryVariant">#0052A3</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+
+    <style name="Theme.JLCleanCo" parent="Base.Theme.JLCleanCo" />
+
+    <!-- Estilos personalizados para textos -->
+    <style name="PoppinsTextAppearance" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <style name="PoppinsTextAppearance.Bold" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/poppins_bold</item>
+    </style>
+
+    <style name="PoppinsTextAppearance.SemiBold" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/poppins_semibold</item>
+    </style>
+
+    <style name="PoppinsTextAppearance.Medium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/poppins_medium</item>
+    </style>
+
+    <!-- Estilo para botones de íconos -->
+    <style name="Widget.App.Button.OutlinedButton.IconOnly" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="iconPadding">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingLeft">12dp</item>
+        <item name="android:paddingRight">12dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+</resources>
